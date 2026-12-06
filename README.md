@@ -3,7 +3,7 @@
 
 # Lean Web
 
-This is a web application running Lean 4 server-side. There is a playground hosted at [live.lean-lang.org](https://live.lean-lang.org) and one at [lean.math.hhu.de](https://lean.math.hhu.de).
+This is a web application running Lean 4 server-side. There is a playground hosted at [live.lean-lang.org](https://live.lean-lang.org).
 
 In contrast to the [Lean 3 web editor](https://github.com/leanprover-community/lean-web-editor), in this web editor, the Lean server is
 running on a web server, and not in the browser.
@@ -42,3 +42,7 @@ Regarding new features, it's best to write an issue first to discuss them: For e
 - [Development](./doc/Development.md): Instructions to contribute to `lean4web` itself
 - [Server Maintenance](./doc/Maintenance.md): For server maintainers
 - [Troubleshoot](./doc/Troubleshoot.md)
+
+## Credits
+
+Created by Alexander Bentkamp and Jon Eugster.
